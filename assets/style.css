@@ -200,6 +200,8 @@ h1 {
   font-size: 15px;
 }
 
+/* 默认单列。两列布局只给带目录的文档页（见下方 .has-toc）——
+   支持页只有 <main> 一个子元素，若无条件套用两列，它会落进 200px 的目录列被压扁。 */
 .doc-layout {
   display: grid;
   grid-template-columns: 1fr;
@@ -345,8 +347,8 @@ h1 {
 }
 
 @media (min-width: 1024px) {
-  .doc-layout { grid-template-columns: 200px 1fr; gap: 64px; }
-  .toc { display: block; }
+  .doc-layout.has-toc { grid-template-columns: 200px 1fr; gap: 64px; }
+  .has-toc .toc { display: block; }
 }
 
 @media (prefers-reduced-motion: reduce) {
