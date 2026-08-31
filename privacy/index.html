@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 — 赛博胶卷 CyberMaki</title>
+<meta name="description" content="赛博胶卷的隐私政策：你的照片、位置与记录只留在你的设备上。无账号、无服务器、无分析、无第三方 SDK。">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container">
+    <a class="nav-brand" href="../index.html">
+      <img src="../assets/icon.png" alt="" width="20" height="20">
+      赛博胶卷
+    </a>
+    <div class="nav-links">
+      <a href="../support/">支持</a>
+      <a href="../privacy/" aria-current="page">隐私政策</a>
+      <a href="../en/privacy/">English</a>
+    </div>
+  </div>
+</nav>
+
+<header class="doc-header">
+  <div class="container">
+    <h1>隐私政策</h1>
+    <p class="doc-meta">生效日期：2026 年 9 月 1 日</p>
+  </div>
+</header>
+
+<div class="container">
+  <div class="doc-layout">
+
+    <aside class="toc">
+      <div class="toc-inner">
+        <h2>目录</h2>
+        <ol>
+          <li><a href="#overview">一、概述</a></li>
+          <li><a href="#data">二、App 里产生哪些数据</a></li>
+          <li><a href="#storage">三、这些数据存在哪里</a></li>
+          <li><a href="#apple">四、与 Apple 服务的交互</a></li>
+          <li><a href="#permissions">五、权限说明</a></li>
+          <li><a href="#never">六、我们不做的事</a></li>
+          <li><a href="#sync">七、关于 iCloud 同步</a></li>
+          <li><a href="#retention">八、数据保留与删除</a></li>
+          <li><a href="#children">九、儿童隐私</a></li>
+          <li><a href="#changes">十、政策变更</a></li>
+          <li><a href="#contact">十一、联系我们</a></li>
+        </ol>
+      </div>
+    </aside>
+
+    <main class="prose">
+
+      <p class="lede">赛博胶卷是一个单机工具。它没有账号体系，没有自己的服务器，也不做任何用户行为分析。你在 App 里记录的一切，都存在你自己的设备上。</p>
+
+      <h2 id="overview">一、概述</h2>
+      <p>本政策说明赛博胶卷（CyberMaki，下称「本 App」）如何处理你的信息。本 App 由个人开发者开发与运营。</p>
+      <p>按 Apple 的定义，「收集数据」指的是把数据传输到开发者可以访问的地方。<strong>本 App 不收集任何数据</strong> —— 我们（开发者）无法看到、也无法取得你在 App 里产生的任何内容。</p>
+
+      <h2 id="data">二、App 里产生哪些数据</h2>
+      <p>使用过程中，以下内容会保存在你的设备上：</p>
+      <ul>
+        <li><strong>胶卷与器材记录</strong>：品牌、型号、ISO、张数、购买与保质日期，机身与镜头信息。</li>
+        <li><strong>拍摄记录</strong>：每一张的时间戳、拍摄地点坐标、光圈快门焦段等曝光参数、推拉冲标记。</li>
+        <li><strong>现场照与实况照片</strong>：你在拍摄时用 App 相机拍下的照片，含实况照片附带的短视频与声音。</li>
+        <li><strong>文字与心情</strong>：你为某一卷或某一张写下的小记与心情标记。</li>
+        <li><strong>扫描件</strong>：你导入的冲扫成片，以及导出到系统相册时写入的 EXIF 与 GPS 信息。</li>
+      </ul>
+
+      <h2 id="storage">三、这些数据存在哪里</h2>
+      <p>全部存在你设备上的两个位置：</p>
+      <ul>
+        <li><strong>本 App 的沙盒</strong>：只有本 App 能读写，其他 App 与我们都无法访问。</li>
+        <li><strong>你的 iOS 照片图库</strong>：仅当你主动执行导出时，本 App 才会把成片写入你的相册并建立专属相簿。</li>
+      </ul>
+      <p>本 App 不设服务器，因此这些内容不存在「上传」这一步。</p>
+
+      <h2 id="apple">四、与 Apple 服务的交互</h2>
+      <p>本 App 只在两种情况下向外发出网络请求，两次都是发给 Apple 的系统服务，且都不携带你的身份信息。这是本 App 全部的对外通信。</p>
+
+      <h3>1. 读取天气与日照时段（Apple WeatherKit）</h3>
+      <p>「今日」页的读光卡需要知道你大致在哪，才能取回当地天气与黄金 / 蓝调时段。</p>
+      <div class="callout">
+        <p><strong>发送给 Apple 的坐标经过粗化处理</strong>：本 App 会先把你的位置四舍五入到约 5 公里的网格，再拿这个粗略坐标去查天气。Apple 收到的不是你的精确位置。</p>
+      </div>
+
+      <h3>2. 把坐标换成城市名（Apple 地图）</h3>
+      <p>为了在照片和时间线下面显示「上海」这样的地名，本 App 需要把坐标反查成城市名，这一步由 Apple 的地图服务完成。</p>
+      <div class="callout">
+        <p><strong>这一处发送的是精确坐标。</strong>读光卡查天气时用的是上面说的粗化坐标；但在「时刻」时间线与「画廊」查看单张照片时，为了得到准确的城市名，发送给 Apple 地图的是<strong>那张照片记录的精确坐标</strong>。我们认为应当把这个区别明确告诉你，而不是笼统地说「只发送粗略位置」。</p>
+      </div>
+      <p>这两项服务由 Apple 提供，其数据处理适用 <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 的隐私政策</a>。我们不会收到这些请求的内容或结果记录。</p>
+
+      <h2 id="permissions">五、权限说明</h2>
+      <p>本 App 会在真正需要时才向你申请权限，你随时可以在「设置」里撤销。拒绝任何一项都不会导致 App 无法使用，只是相应功能降级。</p>
+      <ul>
+        <li><strong>位置（使用 App 期间）</strong>：为每张照片记录拍摄地点，以及读取当地天气与日照时段。拒绝后照片照常记录，只是不带地点，读光卡会提示你开启定位。</li>
+        <li><strong>相机</strong>：拍摄现场照与实况照片。</li>
+        <li><strong>麦克风</strong>：仅在拍摄实况照片时录制现场声音，随实况照片一起保存。</li>
+        <li><strong>照片图库</strong>：导入冲扫成片，以及在你主动导出时写入相册、建立与更新专属相簿。</li>
+      </ul>
+
+      <h2 id="never">六、我们不做的事</h2>
+      <ul>
+        <li>不设账号，不需要注册或登录。</li>
+        <li>不集成任何第三方 SDK、分析工具或广告网络。</li>
+        <li>不做用户行为统计、埋点或崩溃数据回传。</li>
+        <li>不追踪你，不建立用户画像，不向任何第三方出售或共享数据。</li>
+        <li>不索取通讯录、日历、健康、通知等与本 App 功能无关的权限。</li>
+      </ul>
+
+      <h2 id="sync">七、关于 iCloud 同步</h2>
+      <div class="callout">
+        <p><strong>本 App 当前版本不提供 iCloud 同步。</strong>你的记录只存在当前这台设备上 —— 这意味着更换设备、删除 App 或重置设备后，这些记录不会自动恢复。请留意这一点。</p>
+        <p>iCloud 同步在后续版本的计划中。届时数据将存放在你自己的 iCloud 私有数据库里，仍然只有你能访问，我们依旧无法读取。</p>
+      </div>
+
+      <h2 id="retention">八、数据保留与删除</h2>
+      <p>由于所有数据都在你的设备上，删除操作完全由你掌握：</p>
+      <ul>
+        <li>在 App 内删除某一卷、某一张或某条记录，即从设备上移除。</li>
+        <li><strong>删除本 App 会一并清除其沙盒内的全部数据，且不可恢复。</strong></li>
+        <li>你此前主动导出到系统相册的照片属于你的照片图库，不会随 App 删除而消失，需要时请在「照片」App 中自行删除。</li>
+      </ul>
+
+      <h2 id="children">九、儿童隐私</h2>
+      <p>本 App 不面向 13 周岁以下儿童，也不会有意收集儿童的任何信息。事实上本 App 不收集任何用户的信息。</p>
+
+      <h2 id="changes">十、政策变更</h2>
+      <p>若本 App 的功能变化导致数据处理方式改变（例如启用 iCloud 同步），我们会更新本页面并修改顶部的生效日期。重大变更会在 App 的更新说明中一并告知。</p>
+
+      <h2 id="contact">十一、联系我们</h2>
+      <p>对本政策有任何疑问，或希望了解本 App 如何处理你的数据，请发邮件至 <a href="mailto:TODO_EMAIL">TODO_EMAIL</a>。</p>
+
+    </main>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-links">
+      <a href="../index.html">首页</a>
+      <a href="../support/">支持</a>
+      <a href="../privacy/">隐私政策</a>
+      <a href="mailto:TODO_EMAIL">联系我们</a>
+      <a href="../en/privacy/">English</a>
+    </div>
+    <div class="footer-bottom">
+      <span>Copyright &copy; 2026 CyberMaki. 保留所有权利。</span>
+      <span>中国</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/toc.js"></script>
+</body>
+</html>

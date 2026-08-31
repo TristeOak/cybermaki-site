@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — CyberMaki</title>
+<meta name="description" content="CyberMaki's privacy policy: your photographs, locations and notes stay on your device. No account, no server, no analytics, no third-party SDKs.">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container">
+    <a class="nav-brand" href="../index.html">
+      <img src="../../assets/icon.png" alt="" width="20" height="20">
+      CyberMaki
+    </a>
+    <div class="nav-links">
+      <a href="../support/">Support</a>
+      <a href="../privacy/" aria-current="page">Privacy</a>
+      <a href="../../privacy/">简体中文</a>
+    </div>
+  </div>
+</nav>
+
+<header class="doc-header">
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="doc-meta">Effective September 1, 2026</p>
+  </div>
+</header>
+
+<div class="container">
+  <div class="doc-layout">
+
+    <aside class="toc">
+      <div class="toc-inner">
+        <h2>Contents</h2>
+        <ol>
+          <li><a href="#overview">1. Overview</a></li>
+          <li><a href="#data">2. What the app records</a></li>
+          <li><a href="#storage">3. Where it is stored</a></li>
+          <li><a href="#apple">4. Apple services</a></li>
+          <li><a href="#permissions">5. Permissions</a></li>
+          <li><a href="#never">6. What we never do</a></li>
+          <li><a href="#sync">7. About iCloud sync</a></li>
+          <li><a href="#retention">8. Retention and deletion</a></li>
+          <li><a href="#children">9. Children&rsquo;s privacy</a></li>
+          <li><a href="#changes">10. Changes</a></li>
+          <li><a href="#contact">11. Contact</a></li>
+        </ol>
+      </div>
+    </aside>
+
+    <main class="prose">
+
+      <p class="lede">CyberMaki is a standalone tool. It has no accounts, no server of its own, and no analytics. Everything you record in the app stays on your device.</p>
+
+      <h2 id="overview">1. Overview</h2>
+      <p>This policy explains how CyberMaki (&ldquo;the app&rdquo;) handles your information. The app is developed and operated by an independent developer.</p>
+      <p>Under Apple&rsquo;s definition, &ldquo;collecting data&rdquo; means transmitting it somewhere the developer can access it. <strong>This app collects no data.</strong> We cannot see, retrieve, or access anything you create in it.</p>
+
+      <h2 id="data">2. What the app records</h2>
+      <p>As you use the app, the following is saved on your device:</p>
+      <ul>
+        <li><strong>Film and gear records</strong> — brand, stock, ISO, frame count, purchase and expiry dates, camera bodies and lenses.</li>
+        <li><strong>Frame records</strong> — timestamp, coordinates of where the frame was shot, exposure settings such as aperture, shutter and focal length, and push/pull notes.</li>
+        <li><strong>Scene photos and Live Photos</strong> — pictures taken with the app&rsquo;s camera while shooting, including the short video and audio that a Live Photo carries.</li>
+        <li><strong>Notes and moods</strong> — anything you write about a roll or a frame.</li>
+        <li><strong>Scans</strong> — the developed images you import, plus the EXIF and GPS data written into them when you export to your photo library.</li>
+      </ul>
+
+      <h2 id="storage">3. Where it is stored</h2>
+      <p>In two places, both on your device:</p>
+      <ul>
+        <li><strong>The app&rsquo;s own sandbox</strong> — readable only by this app. No other app, and no one else, can reach it.</li>
+        <li><strong>Your iOS photo library</strong> — only when you explicitly export. The app writes finished images into your library and maintains an album for them.</li>
+      </ul>
+      <p>There is no server behind this app, so there is no upload step.</p>
+
+      <h2 id="apple">4. Apple services</h2>
+      <p>The app makes network requests in exactly two situations. Both go to Apple&rsquo;s system services, and neither carries anything that identifies you. This is the entirety of the app&rsquo;s outbound communication.</p>
+
+      <h3>Weather and daylight windows (Apple WeatherKit)</h3>
+      <p>The light-reading card on the Today screen needs to know roughly where you are in order to fetch local weather and the golden and blue hour windows.</p>
+      <div class="callout">
+        <p><strong>The coordinates sent to Apple are deliberately coarsened.</strong> The app first rounds your location to a grid of roughly 5 km, and queries the weather with that approximate point. Apple does not receive your precise location for this.</p>
+      </div>
+
+      <h3>Turning coordinates into a place name (Apple Maps)</h3>
+      <p>To show a place name such as &ldquo;Shanghai&rdquo; under a photograph, the app asks Apple&rsquo;s mapping service to reverse-geocode a coordinate.</p>
+      <div class="callout">
+        <p><strong>This request carries a precise coordinate.</strong> Weather lookups use the coarsened point described above, but when the Moments timeline or the Gallery lightbox shows the city a photograph was taken in, the coordinate sent to Apple Maps is the <strong>exact one recorded for that frame</strong>. We would rather state this difference plainly than tell you we only ever send approximate locations.</p>
+      </div>
+      <p>Both services are operated by Apple; their handling of that data is governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple&rsquo;s Privacy Policy</a>. We receive no record of these requests or their results.</p>
+
+      <h2 id="permissions">5. Permissions</h2>
+      <p>The app asks for each permission at the moment it is actually needed, and you can revoke any of them in Settings at any time. Declining never breaks the app — the related feature simply degrades.</p>
+      <ul>
+        <li><strong>Location (While Using the App)</strong> — to record where each frame was shot, and to read local weather and daylight windows. If you decline, frames are still recorded, just without a place; the light-reading card offers to enable it later.</li>
+        <li><strong>Camera</strong> — to take scene photos and Live Photos.</li>
+        <li><strong>Microphone</strong> — only while capturing a Live Photo, to record the sound that accompanies it.</li>
+        <li><strong>Photo Library</strong> — to import scans, and, when you choose to export, to write images into your library and create or update the app&rsquo;s album.</li>
+      </ul>
+
+      <h2 id="never">6. What we never do</h2>
+      <ul>
+        <li>No accounts. Nothing to register, nothing to log in to.</li>
+        <li>No third-party SDKs, analytics frameworks, or advertising networks.</li>
+        <li>No usage tracking, event logging, or crash reporting sent anywhere.</li>
+        <li>No profiling, and no selling or sharing of data with anyone.</li>
+        <li>No requests for contacts, calendar, health, or any other permission unrelated to the app&rsquo;s purpose.</li>
+      </ul>
+
+      <h2 id="sync">7. About iCloud sync</h2>
+      <div class="callout">
+        <p><strong>This version does not offer iCloud sync.</strong> Your records exist only on the device you created them on. Changing devices, deleting the app, or resetting the phone will not carry them over. Please keep this in mind.</p>
+        <p>iCloud sync is planned for a later release. When it arrives, data will live in your own private iCloud database — still accessible only to you, and still unreadable by us.</p>
+      </div>
+
+      <h2 id="retention">8. Retention and deletion</h2>
+      <p>Because everything is on your device, deletion is entirely in your hands:</p>
+      <ul>
+        <li>Deleting a roll, a frame, or a note inside the app removes it from the device.</li>
+        <li><strong>Deleting the app erases everything in its sandbox, permanently and irrecoverably.</strong></li>
+        <li>Photographs you previously exported belong to your photo library and are unaffected by deleting the app. Remove them in the Photos app if you wish.</li>
+      </ul>
+
+      <h2 id="children">9. Children&rsquo;s privacy</h2>
+      <p>The app is not directed at children under 13 and does not knowingly collect information from them. In fact it collects no information from anyone.</p>
+
+      <h2 id="changes">10. Changes</h2>
+      <p>If a change to the app alters how data is handled — enabling iCloud sync, for example — this page will be updated and the effective date at the top revised. Significant changes will also be noted in the app&rsquo;s release notes.</p>
+
+      <h2 id="contact">11. Contact</h2>
+      <p>Questions about this policy, or about how the app handles your data, are welcome at <a href="mailto:TODO_EMAIL">TODO_EMAIL</a>.</p>
+
+    </main>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="../support/">Support</a>
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="mailto:TODO_EMAIL">Contact</a>
+      <a href="../../privacy/">简体中文</a>
+    </div>
+    <div class="footer-bottom">
+      <span>Copyright &copy; 2026 CyberMaki. All rights reserved.</span>
+      <span>China</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/toc.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — CyberMaki</title>
+<meta name="description" content="Help and contact for CyberMaki: common questions, backup notes, and how to report a problem.">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container">
+    <a class="nav-brand" href="../index.html">
+      <img src="../../assets/icon.png" alt="" width="20" height="20">
+      CyberMaki
+    </a>
+    <div class="nav-links">
+      <a href="../support/" aria-current="page">Support</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../../support/">简体中文</a>
+    </div>
+  </div>
+</nav>
+
+<header class="doc-header">
+  <div class="container">
+    <h1>Support</h1>
+    <p class="doc-meta">A problem, an idea, or just something you want to say — write in.</p>
+  </div>
+</header>
+
+<div class="container">
+  <div class="doc-layout">
+    <main class="prose">
+
+      <h2>Get in touch</h2>
+      <p>Email is the most reliable way to reach me, and I answer personally: <a href="mailto:TODO_EMAIL">TODO_EMAIL</a></p>
+      <p>When reporting a bug, these details make it much faster to fix: your iPhone model and iOS version, the app version, which screen it happened on, and &ldquo;what I did &rarr; what I expected &rarr; what actually happened.&rdquo;</p>
+
+      <h2>Common questions</h2>
+
+      <div class="faq">
+
+        <details open>
+          <summary>How do I log my first roll?</summary>
+          <p>Start in Library by adding a camera body and a roll of film. They are the source of everything else — without them there is nothing to shoot or archive.</p>
+          <p>Then go to Shoot, load that roll into the body, and the workbench appears. From there, each time you fire the real shutter, advance a frame in the app and that frame&rsquo;s time and place are recorded.</p>
+        </details>
+
+        <details>
+          <summary>Where is my data? Will I lose it when I change phones?</summary>
+          <p><strong>Yes, you will — please read this one.</strong> In this version everything lives only on the device you created it on. There is no iCloud sync and no server backup. Changing devices, deleting the app, or resetting the phone will not bring your records back.</p>
+          <p>This is the trade-off that keeps your data entirely in your hands. iCloud sync is planned for a later release; it will use your own private iCloud database, which we still cannot read.</p>
+          <p>Until then, if a set of scans matters to you, export it to your photo library. Photos there are covered by iCloud Photos or your device backup, independently of this app.</p>
+        </details>
+
+        <details>
+          <summary>How do I import scans from the lab?</summary>
+          <p>Open the roll in Gallery, choose import, and pick that roll&rsquo;s scans from your photo library. The app matches each file, in order, to the frames you logged.</p>
+          <p>If the number of scans doesn&rsquo;t match the number of frames — a missed shot, an extra scan, a blank — the import walks you through the pairings rather than guessing.</p>
+          <p>Once paired, the shooting time and GPS are written into each image&rsquo;s EXIF, so that information travels with the photo when you export it.</p>
+        </details>
+
+        <details>
+          <summary>Why does it need my location? What if I say no?</summary>
+          <p>Two reasons: to record where each frame was shot, and to read local weather and the golden and blue hour windows on the Today screen.</p>
+          <p>Declining is perfectly workable. Frames are still recorded, just without a place, and the light-reading card becomes a prompt you can act on later from Settings.</p>
+          <p>One detail worth knowing: for weather, the coordinate sent to Apple is first coarsened to roughly 5 km — not your precise location. See the <a href="../privacy/">privacy policy</a>.</p>
+        </details>
+
+        <details>
+          <summary>The card says it can&rsquo;t read the light. What now?</summary>
+          <p>First check that you&rsquo;re online — weather data needs a connection, so airplane mode or poor signal will stop it.</p>
+          <p>Then check that location is allowed and that your device can actually get a fix; indoors or underground this sometimes takes a moment.</p>
+          <p>If both look fine, tap the card to retry. If it keeps failing, please write in.</p>
+        </details>
+
+        <details>
+          <summary>Which languages and devices are supported?</summary>
+          <p>The interface is available in English, 简体中文, 日本語 and 繁體中文, following your system language. You can also set a language just for this app in Settings.</p>
+          <p>This version is built for iPhone and requires iOS 26.1 or later.</p>
+        </details>
+
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="../support/">Support</a>
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="mailto:TODO_EMAIL">Contact</a>
+      <a href="../../support/">简体中文</a>
+    </div>
+    <div class="footer-bottom">
+      <span>Copyright &copy; 2026 CyberMaki. All rights reserved.</span>
+      <span>China</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
