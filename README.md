@@ -35,5 +35,5 @@ python3 -m http.server 8000
 
 ## 待办
 
-- [ ] 全站 `TODO_EMAIL` 占位符替换为真实联系邮箱
+- [x] 全站 `TODO_EMAIL` 已替换为公开别名：隐私政策正文用 `privacy@`，其余（支持页正文、首页、各页脚）用 `help@`。主邮箱不出现在任何公开文件里。
 - [ ] App 上架后，首页把「即将上架」改为 App Store 链接
