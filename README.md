@@ -1,7 +1,7 @@
 # cybermaki-site
 
-赛博胶卷 / CyberMaki 的官方站点。承载 App Store Connect 必填的两个 URL：
-**隐私政策**与**支持**。
+赛博胶卷 / CyberMaki 的官方站点。承载 App Store Connect 必填的 URL：
+**隐私政策**、**支持**，以及高级版订阅要求的**使用条款**。
 
 - 纯静态 HTML + CSS，**无框架、无构建步骤、无外部请求**
 - 字体走系统栈（Apple 设备上即 SF Pro），不加载任何 webfont
@@ -14,9 +14,11 @@
 index.html              中文首页
 privacy/index.html      隐私政策（中）
 support/index.html      支持（中）
+terms/index.html        使用条款（中）
 en/index.html           English home
 en/privacy/index.html   Privacy Policy
 en/support/index.html   Support
+en/terms/index.html     Terms of Use
 assets/style.css        全站样式
 assets/toc.js           长文档目录高亮（可选增强，禁用 JS 不影响阅读）
 ```
