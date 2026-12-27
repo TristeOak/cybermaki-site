@@ -52,9 +52,17 @@
 
         <details>
           <summary>Where is my data? Will I lose it when I change phones?</summary>
-          <p><strong>Yes, you will — please read this one.</strong> In this version everything lives only on the device you created it on. There is no iCloud sync and no server backup. Changing devices, deleting the app, or resetting the phone will not bring your records back.</p>
-          <p>This is the trade-off that keeps your data entirely in your hands. iCloud sync is planned for a later release; it will use your own private iCloud database, which we still cannot read.</p>
-          <p>Until then, if a set of scans matters to you, export it to your photo library. Photos there are covered by iCloud Photos or your device backup, independently of this app.</p>
+          <p><strong>Not if you are signed in to iCloud.</strong> Your records are stored on your device and sync to your own iCloud automatically. After changing phones or reinstalling the app, sign in with the same Apple Account and they come back by themselves. You can see the sync status under Settings &rarr; Data inside the app.</p>
+          <p>If you are not signed in to iCloud, or have turned iCloud off for CyberMaki in system Settings, your records exist only on that device and will not come back after you change devices or delete the app.</p>
+          <p>Photographs use your iCloud storage. When it runs out, syncing stops and your records stay on the device. The data is in your own iCloud, which we cannot read.</p>
+          <p>For scans that matter, exporting to your photo library is still a good second copy.</p>
+        </details>
+
+        <details>
+          <summary>My two devices disagree, or a roll changed status by itself?</summary>
+          <p>When two devices make changes while offline, the app merges them by fixed rules once they are back online, and every device ends up with the same result:</p>
+          <p>A camera keeps only the roll that was loaded later as the one being shot, and the earlier roll becomes &ldquo;To Develop&rdquo;. If a camera was deleted, the roll inside it goes back to &ldquo;In Stock&rdquo;. A roll&rsquo;s status follows the last step recorded on its timeline. A roll that was changed this way gets a note on its timeline.</p>
+          <p>If the result is wrong, use &ldquo;Correct Status&rdquo; in the menu at the top right of the roll&rsquo;s page.</p>
         </details>
 
         <details>
